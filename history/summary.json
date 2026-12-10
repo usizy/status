@@ -6,9 +6,9 @@
     "slug": "usizy",
     "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.39%",
-    "uptimeWeek": "99.91%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 1143,
     "timeDay": 5735,
@@ -16,8 +16,7 @@
     "timeMonth": 1187,
     "timeYear": 595,
     "dailyMinutesDown": {
-      "2025-12-15": 27,
-      "2026-12-10": 9
+      "2025-12-15": 27
     }
   },
   {
@@ -25,21 +24,21 @@
     "url": "https://usizy.com/dashboard/health-check/",
     "icon": "https://icons.duckduckgo.com/ip3/usizy.com.ico",
     "slug": "dashboard",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.32%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
+    "status": "up",
+    "uptime": "99.98%",
+    "uptimeDay": "98.53%",
+    "uptimeWeek": "99.79%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "99.99%",
     "time": 1333,
-    "timeDay": 5573,
-    "timeWeek": 1851,
-    "timeMonth": 739,
-    "timeYear": 530,
+    "timeDay": 4054,
+    "timeWeek": 1758,
+    "timeMonth": 748,
+    "timeYear": 532,
     "dailyMinutesDown": {
       "2025-12-15": 27,
       "2026-04-23": 28,
-      "2026-12-10": 10
+      "2026-12-10": 21
     }
   },
   {
